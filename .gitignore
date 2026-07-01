@@ -1,0 +1,54 @@
+# ========================
+# Environment & Config
+# ========================
+.env
+.env.*
+config/database.php
+config/mail.php
+
+# ========================
+# PHP / Composer
+# ========================
+vendor/
+composer.lock
+
+# ========================
+# Node / NPM
+# ========================
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# ========================
+# Logs & Cache
+# ========================
+*.log
+logs/
+cache/
+tmp/
+storage/logs/
+
+# ========================
+# Sensitive / Upload files
+# ========================
+public/uploads/
+uploads/
+
+# ========================
+# IDE / Editor
+# ========================
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.swp
+.DS_Store
+Thumbs.db
+
+# ========================
+# XAMPP / Server specific
+# ========================
+*.bak
+*.sql.gz

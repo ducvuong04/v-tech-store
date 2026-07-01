@@ -1,0 +1,10 @@
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    
+    # If the request is already pointing to public/, stop processing
+    RewriteRule ^public/ - [L]
+    
+    # Rewrite all other requests to public/
+    RewriteRule ^$ public/ [L]
+    RewriteRule ^(.*)$ public/$1 [L]
+</IfModule>
